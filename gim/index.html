@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Piyu's Journey</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="space-bg"></div>
+  <canvas id="stars"></canvas>
+
+  <!-- HEADER -->
+  <header>
+    <div class="burger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="menu" id="menu">
+      <a href="#" onclick="openModal('faq')">FAQ</a>
+      <a href="#" onclick="openModal('settings')">Pengaturan</a>
+      <a href="#" onclick="openModal('credits')">Credits</a>
+    </div>
+  </header>
+
+  <!-- TITLE -->
+  <div class="title">
+    <h1>Piyu's Journey</h1>
+  </div>
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button class="btn">PiyuNova</button>
+    <button class="btn">Passage of Stars</button>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">✕</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

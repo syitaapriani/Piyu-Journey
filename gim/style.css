@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: black;
+}
+
+/* BACKGROUND IMAGE */
+.space-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(10,0,30,0.6), rgba(10,0,30,0.6)),
+    url('bg-space.jpg') center / cover no-repeat;
+  z-index: 1;
+}
+
+/* CANVAS */
+canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+/* HEADER */
+header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 5;
+}
+
+/* BURGER */
+.burger {
+  width: 36px;
+  cursor: pointer;
+}
+.burger span {
+  display: block;
+  height: 4px;
+  background: white;
+  margin: 6px 0;
+  border-radius: 2px;
+}
+
+/* MENU */
+.menu {
+  margin-top: 10px;
+  background: rgba(30,0,60,0.9);
+  padding: 15px;
+  border-radius: 12px;
+  display: none;
+}
+.menu a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+}
+.menu a:hover {
+  color: gold;
+}
+
+/* TITLE */
+.title {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  color: white;
+}
+.title h1 {
+  font-size: 64px;
+  text-shadow: 0 0 25px #c77dff;
+}
+
+/* BUTTONS */
+.buttons {
+  position: absolute;
+  top: 55%;
+  width: 100%;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 4;
+}
+
+.btn {
+  padding: 18px 42px;
+  border-radius: 50px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #9b5cff, #ffb7ff);
+  color: #1a0033;
+  box-shadow: 0 0 30px rgba(255,255,255,0.4);
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 45px gold;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #2b0055, #12001f);
+  padding: 25px;
+  width: 320px;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 0 40px rgba(200,150,255,0.6);
+  position: relative;
+  animation: pop 0.3s ease;
+}
+
+.modal-content h2 {
+  margin-bottom: 10px;
+  color: #ffd6ff;
+}
+
+.modal-content p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  cursor: pointer;
+}
+
+@keyframes pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
